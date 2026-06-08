@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Emociones - FocusLife</title>
+
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+    <div class="contenedor">
+
+        <h1>Registro de Emociones</h1>
+
+        <select id="emocion">
+
+            <option value="">Seleccione una emoción</option>
+
+            <option value="Feliz">😊 Feliz</option>
+
+            <option value="Neutral">😐 Neutral</option>
+
+            <option value="Triste">😔 Triste</option>
+
+            <option value="Estresado">😣 Estresado</option>
+
+            <option value="Cansado">😴 Cansado</option>
+
+        </select>
+
+        <br><br>
+
+        <button onclick="guardarEmocion()">
+            Guardar Emoción
+        </button>
+
+        <br><br>
+
+        <h3 id="mensaje"></h3>
+
+        <button onclick="window.location.href='dashboard.html'">
+            Volver al Dashboard
+        </button>
+
+    </div>
+
+    <script src="js/emociones.js"></script>
+
+</body>
+</html>
